@@ -22,7 +22,8 @@
       "categories" : [
         "utilities",
         "menubar",
-        "system"
+        "system",
+        "productivity"
       ],
       "icon_url" : "https://raw.githubusercontent.com/matthewrball/abendrot/main/assets/abendrot-icon.png",
       "languages" : [
@@ -31,7 +32,10 @@
       "official_site" : "https://abendrot.app",
       "repo_url" : "https://github.com/matthewrball/abendrot",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/matthewrball/abendrot/main/assets/abendrot-demo.gif",
+        "https://abendrot.app/og-image.png?v=9340d6810856",
+        "https://abendrot.app/assets/features/popover.webp",
+        "https://abendrot.app/assets/features/displays.webp"
       ],
       "short_description" : "Free open-source Mac screen warmer that cuts nighttime blue light and warms every display around local sunset.",
       "title" : "Abendrot"
@@ -55,7 +59,8 @@
         "https://raw.githubusercontent.com/lostjared/Acid.Cam.v2.OSX/master/screens/log.png",
         "https://raw.githubusercontent.com/lostjared/Acid.Cam.v2.OSX/master/screens/pref.png",
         "https://raw.githubusercontent.com/lostjared/Acid.Cam.v2.OSX/master/screens/image.png",
-        "https://raw.githubusercontent.com/lostjared/Acid.Cam.v2.OSX/master/screens/keys.png"
+        "https://raw.githubusercontent.com/lostjared/Acid.Cam.v2.OSX/master/screens/keys.png",
+        "https://lostsidedead.biz/acidcamosx/acimg.jpeg"
       ],
       "short_description" : "Acid Cam v2 for macOS distorts video to create art. ",
       "title" : "Acid.Cam.v2.OSX"
@@ -1560,6 +1565,24 @@
       ],
       "short_description" : "Automatically mute the sound when headphones disconnect / Mac awake from sleep.",
       "title" : "AutoMute"
+    },
+    {
+      "categories" : [
+        "video",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/keellab-dev/avatar-studio/main/app/build/icon.png",
+      "languages" : [
+        "swift",
+        "javascript"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/keellab-dev/avatar-studio",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/keellab-dev/avatar-studio/main/assets/hero-preview.png"
+      ],
+      "short_description" : "Local Apple Silicon screen recorder and video editor with 60Hz auto-zoom, 3D VRM/Live2D avatars, invisible teleprompter, offline speech text editing, and AI CLI.",
+      "title" : "Avatar Studio"
     },
     {
       "categories" : [
@@ -6708,6 +6731,26 @@
       "title" : "Floppeek"
     },
     {
+      "app_store_url" : "https://apps.apple.com/app/id6835913837?platform=mac",
+      "categories" : [
+        "notes",
+        "productivity"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/wesleyel/flowie/main/assets/icon.png",
+      "languages" : [
+        "rust"
+      ],
+      "official_site" : "https://flowie.org/",
+      "repo_url" : "https://github.com/wesleyel/flowie",
+      "screenshots" : [
+        "https://flowie.org/images/01-outline-en-US.jpg",
+        "https://flowie.org/images/07-links-en-US.jpg",
+        "https://flowie.org/images/08-dark-en-US.jpg"
+      ],
+      "short_description" : "Keyboard-first outliner with backlinks, live mirrors and natively rendered LaTeX math, storing notes locally.",
+      "title" : "Flowie"
+    },
+    {
       "categories" : [
         "menubar",
         "development"
@@ -7295,21 +7338,18 @@
         "menubar",
         "utilities"
       ],
-      "icon_url" : "https://github.githubassets.com/favicons/favicon-dark.png",
+      "icon_url" : "https://raw.githubusercontent.com/AlexanderSmyslowski/gdrive-tiger-backup/main/docs/images/app-icon.png",
       "languages" : [
         "objective_c",
         "shell"
       ],
-      "official_site" : "https://github.com/AlexanderSmyslowski/gdrive-tiger-backup",
+      "official_site" : "https://alexandersmyslowski.github.io/gdrive-tiger-backup/",
       "repo_url" : "https://github.com/AlexanderSmyslowski/gdrive-tiger-backup",
       "screenshots" : [
         "https://raw.githubusercontent.com/AlexanderSmyslowski/gdrive-tiger-backup/main/docs/images/overview.png",
         "https://raw.githubusercontent.com/AlexanderSmyslowski/gdrive-tiger-backup/main/docs/images/overview-tiger.png",
         "https://raw.githubusercontent.com/AlexanderSmyslowski/gdrive-tiger-backup/main/docs/images/overview-history.png",
-        "https://raw.githubusercontent.com/AlexanderSmyslowski/gdrive-tiger-backup/main/docs/images/omarchy-plugin.png",
-        "https://github.com/AlexanderSmyslowski/gdrive-tiger-backup/raw/main/docs/images/overview.png",
-        "https://github.com/AlexanderSmyslowski/gdrive-tiger-backup/raw/main/docs/images/overview-history.png",
-        "https://github.com/AlexanderSmyslowski/gdrive-tiger-backup/raw/main/docs/images/overview-tiger.png"
+        "https://raw.githubusercontent.com/AlexanderSmyslowski/gdrive-tiger-backup/main/docs/images/omarchy-plugin.png"
       ],
       "short_description" : "Scheduled, read-only, versioned backups of Google Drive to an external disk or SMB NAS, with verified restores and a toggleable Mac OS X 10.4 Tiger look.",
       "title" : "GDrive Backup Tiger"
@@ -7588,10 +7628,16 @@
       "languages" : [
         "typescript"
       ],
-      "official_site" : "",
+      "official_site" : "https://github.com/apps/desktop",
       "repo_url" : "https://github.com/desktop/desktop",
       "screenshots" : [
-        "https://cloud.githubusercontent.com/assets/359239/26094502/a1f56d02-3a5d-11e7-8799-23c7ba5e5106.png"
+        "https://cloud.githubusercontent.com/assets/359239/26094502/a1f56d02-3a5d-11e7-8799-23c7ba5e5106.png",
+        "https://raw.githubusercontent.com/desktop/desktop/development/docs/assets/unreachable-commits-demo.gif",
+        "https://raw.githubusercontent.com/desktop/desktop/development/docs/assets/ado-prompt.png",
+        "https://raw.githubusercontent.com/desktop/desktop/development/docs/assets/bitbucket-prompt.png",
+        "https://raw.githubusercontent.com/desktop/desktop/development/docs/assets/git-credential-manager.png",
+        "https://raw.githubusercontent.com/desktop/desktop/development/docs/assets/gitlab-prompt.png",
+        "https://raw.githubusercontent.com/desktop/desktop/development/docs/assets/unreachable-commits-history.png"
       ],
       "short_description" : "Simple collaboration from your desktop. ",
       "title" : "GitHub Desktop"
@@ -7633,7 +7679,7 @@
       "categories" : [
         "development/git"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/git-up/GitUp/master/GitUp/Application/Application.xcassets/AppIcon.appiconset/icon_512x512@2x.png",
       "languages" : [
         "objective_c"
       ],
@@ -7644,7 +7690,9 @@
         "https://i.imgur.com/ZfxM7su.png",
         "https://i.imgur.com/29hxDcJ.png",
         "https://i.imgur.com/dWpJExk.png",
-        "https://i.imgur.com/6cuPcT4.png"
+        "https://i.imgur.com/6cuPcT4.png",
+        "https://github.com/user-attachments/assets/de78def6-798a-439b-bce6-a926de9b0a6d",
+        "https://github.com/user-attachments/assets/e904078c-f6de-486f-8e61-e1e6cdc57afb"
       ],
       "short_description" : "The Git interface you've been missing all your life has finally arrived. ",
       "title" : "GitUp"
@@ -7671,14 +7719,18 @@
         "utilities",
         "menubar"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/glanceformac/glance/main/Resources/icon/glance-icon.svg",
       "languages" : [
         "swift"
       ],
       "official_site" : "https://glanceformac.vercel.app",
       "repo_url" : "https://github.com/glanceformac/glance",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/glanceformac/glance/main/docs/images/1.1/characters.png",
+        "https://raw.githubusercontent.com/glanceformac/glance/main/docs/images/1.1/shadow-clones.png",
+        "https://raw.githubusercontent.com/glanceformac/glance/main/docs/images/1.1/shadow-clones-pill.png",
+        "https://raw.githubusercontent.com/glanceformac/glance/main/docs/images/1.1/touch-bar.png",
+        "https://raw.githubusercontent.com/glanceformac/glance/main/docs/images/1.1/clipboard-switches.png"
       ],
       "short_description" : "Turns the MacBook notch into a live island with music and synced lyrics, Cinema mode that makes the screen and Touch Bar glow with Chrome video, Claude Code approvals, a teleprompter, a file shelf and keep awake.",
       "title" : "Glance"
@@ -7825,7 +7877,9 @@
       "official_site" : "",
       "repo_url" : "https://github.com/yqrashawn/GokuRakuJoudo",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/yqrashawn/GokuRakuJoudo/master/resources/images/karabiner-profile.jpg",
+        "https://raw.githubusercontent.com/yqrashawn/GokuRakuJoudo/master/resources/images/karabiner.json.png",
+        "https://raw.githubusercontent.com/yqrashawn/GokuRakuJoudo/master/resources/images/karabiner.edn.png"
       ],
       "short_description" : "Karabiner-Elements configuration manager, rescue to bloated karabiner.json ",
       "title" : "GokuRakuJoudo"
@@ -7907,7 +7961,8 @@
       ],
       "icon_url" : "https://raw.githubusercontent.com/w3ltyyy/Grain/main/docs/images/icon.png",
       "languages" : [
-        "swift"
+        "swift",
+        "dart"
       ],
       "official_site" : "https://grained.space",
       "repo_url" : "https://github.com/w3ltyyy/Grain",
@@ -7978,15 +8033,23 @@
         "menubar",
         "utilities"
       ],
-      "icon_url" : "",
+      "icon_url" : "https://raw.githubusercontent.com/Enzoo404/gravitybox/main/assets/master-1024.png",
       "languages" : [
+        "javascript",
         "typescript",
         "swift"
       ],
       "official_site" : "https://github.com/Enzoo404/gravitybox",
       "repo_url" : "https://github.com/Enzoo404/gravitybox",
       "screenshots" : [
-
+        "https://raw.githubusercontent.com/Enzoo404/gravitybox/main/assets/screenshots/hud/en-hud-capsules-dark.png",
+        "https://raw.githubusercontent.com/Enzoo404/gravitybox/main/assets/screenshots/hud/en-hud-card-context-dark.png",
+        "https://raw.githubusercontent.com/Enzoo404/gravitybox/main/assets/screenshots/hud/en-hud-card-session-dark.png",
+        "https://raw.githubusercontent.com/Enzoo404/gravitybox/main/assets/screenshots/hud/en-hud-card-tokens-dark.png",
+        "https://raw.githubusercontent.com/Enzoo404/gravitybox/main/assets/screenshots/hud/en-hud-dark.png",
+        "https://raw.githubusercontent.com/Enzoo404/gravitybox/main/assets/screenshots/hud/hud-capsules-dark.png",
+        "https://raw.githubusercontent.com/Enzoo404/gravitybox/main/assets/screenshots/hud/hud-card-context-dark.png",
+        "https://raw.githubusercontent.com/Enzoo404/gravitybox/main/assets/screenshots/hud/hud-card-session-dark.png"
       ],
       "short_description" : "Zero-patch Google Antigravity companion with floating HUD, quota and token tracking, account switching, and local network routing.",
       "title" : "GravityBox"
@@ -8194,6 +8257,23 @@
       ],
       "short_description" : "Menu bar launcher for one-click, toggleable terminal and app snippets.",
       "title" : "Hangar"
+    },
+    {
+      "categories" : [
+        "menubar",
+        "development"
+      ],
+      "icon_url" : "https://harbofly.app/harbofly-icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://harbofly.app",
+      "repo_url" : "https://github.com/carloshpdoc/Harbofly",
+      "screenshots" : [
+        "https://harbofly.app/harbofly-demo-en.jpg"
+      ],
+      "short_description" : "Menu bar app and CLI that reclaims disk space from dev build artifacts, caches and AI model weights. Trash-first, git-aware stale project detection.",
+      "title" : "Harbofly"
     },
     {
       "categories" : [
@@ -13297,6 +13377,22 @@
     },
     {
       "categories" : [
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/az-13/mirrorcord/main/docs/icon.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://az-13.github.io/mirrorcord/",
+      "repo_url" : "https://github.com/az-13/mirrorcord",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/az-13/mirrorcord/main/docs/hero.png"
+      ],
+      "short_description" : "Show and control a USB-connected iPhone in a window: click to tap, swipe with the trackpad, type, and hear the iPhone's sound. Works on Macs that can't run iPhone Mirroring, such as Intel Macs without a T2 chip.",
+      "title" : "Mirrorcord"
+    },
+    {
+      "categories" : [
         "podcast"
       ],
       "icon_url" : "",
@@ -16402,6 +16498,26 @@
     },
     {
       "categories" : [
+        "productivity",
+        "utilities",
+        "images"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/k7airos/PastePlus/main/Resources/AppIconSource.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "https://pasteplus.akang.store/en",
+      "repo_url" : "https://github.com/k7airos/PastePlus",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/k7airos/PastePlus/main/docs/assets/preview-clothesline-hero.png",
+        "https://raw.githubusercontent.com/k7airos/PastePlus/main/docs/assets/preview-capture.png",
+        "https://raw.githubusercontent.com/k7airos/PastePlus/main/docs/assets/preview-recording.png"
+      ],
+      "short_description" : "Local-first native clipboard history, screenshot & scrolling capture, auto-zoom screen recorder, pin-to-screen, and collage tool.",
+      "title" : "PastePlus"
+    },
+    {
+      "categories" : [
         "vpn--proxy",
         "development"
       ],
@@ -16943,6 +17059,7 @@
       "title" : "Pixlift"
     },
     {
+      "app_store_url" : "https://apps.apple.com/app/pixtamer/id6831520622",
       "categories" : [
         "images"
       ],
@@ -16953,6 +17070,7 @@
       "official_site" : "https://sidhantsinha.com/apps/pixtamer",
       "repo_url" : "https://github.com/heysidhant/pixtamer",
       "screenshots" : [
+        "https://raw.githubusercontent.com/heysidhant/pixtamer/main/docs/demo.gif",
         "https://raw.githubusercontent.com/heysidhant/pixtamer/main/docs/screenshot.png"
       ],
       "short_description" : "Batch convert, compress, resize and rename images into web-ready JPEG, PNG, WebP and AVIF, with responsive widths and presets.",
